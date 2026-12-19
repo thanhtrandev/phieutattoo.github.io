@@ -40,6 +40,7 @@ bookingForm?.addEventListener('submit', (event) => {
   const body = [
     `Tên: ${formData.get('name')}`,
     `Email liên hệ: ${formData.get('email')}`,
+    `Ngày/khung giờ mong muốn: ${formData.get('preferredTime') || '(chưa chọn)'}`,
     `Phong cách: ${formData.get('style')}`,
     '',
     'Ý tưởng / lời nhắn:',

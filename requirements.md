@@ -1,18 +1,10 @@
 # Yêu cầu sản phẩm — Phiêu Tattoo Artist
 
 ## Mục tiêu
-Tạo trang web giới thiệu tattoo studio Phiêu với giao diện editorial tối giản, tông đen–kem và điểm nhấn cam lấy theo logo do chủ studio cung cấp; phản hồi tốt trên điện thoại.
+Giới thiệu Phiêu là một tattoo studio riêng tư, nơi chủ studio cũng là artist. Nhận khách theo lịch hẹn riêng, mỗi khung giờ chỉ dành cho một booking; không nhận khách vãng lai. Slogan chính xác: “art on the skin, story in the heart”.
 
 ## Nội dung và chức năng
-- Trang chủ giới thiệu Phiêu Tattoo Artist và lời mời đặt lịch.
-- Sử dụng logo gốc của Phiêu do chủ studio cung cấp trong nhận diện website.
-- Portfolio tuyển chọn tác phẩm tham khảo cho các hướng blackwork, fine line và illustrative.
-- Giới thiệu artist và cách tiếp cận sáng tác.
-- Nêu quy trình tư vấn, vệ sinh và chăm sóc sau xăm ở mức thông tin chung, không đưa tuyên bố y tế hoặc cam kết chưa được studio xác thực.
-- Khu vực thông tin studio và liên hệ dùng nội dung mẫu, dễ thay thế.
-- CTA liên hệ/đặt lịch; không giả vờ gửi dữ liệu tới backend.
+Website dùng logo Phiêu và ảnh chân dung artist/chủ tiệm do người dùng cung cấp. Trang có phần giới thiệu, portfolio tham khảo, quy trình, lời mời gửi yêu cầu booking qua email và thông tin liên hệ dễ thay thế. Form cho khách nhập thông tin liên hệ, phong cách, ý tưởng và ngày/khung giờ mong muốn; chỉ gửi yêu cầu để Phiêu phản hồi xác nhận, không tự giữ chỗ hoặc xác nhận lịch.
 
 ## Ranh giới
-- Không yêu cầu tài khoản, máy chủ, cơ sở dữ liệu hay thanh toán.
-- Tên studio và logo đã được chủ studio xác nhận. Tiểu sử, địa chỉ, giờ mở cửa, email và giá vẫn là thông tin mẫu cần xác nhận trước khi công bố.
-- Hình ảnh portfolio hiện tại là tư liệu tham khảo có ghi nguồn, không phải tác phẩm của Phiêu Tattoo Artist; cần thay bằng ảnh studio được cấp quyền trước khi công bố.
+Không cần tài khoản, máy chủ, cơ sở dữ liệu hay thanh toán. Địa chỉ, email, giờ mở cửa và giá vẫn là thông tin mẫu cần chủ studio cập nhật. Hình ảnh trong gallery là tư liệu tham khảo có ghi nguồn, không phải tác phẩm của Phiêu; cần thay bằng ảnh/tác phẩm được phép sử dụng trước khi công bố. Thông tin vệ sinh và chăm sóc sau xăm không được khẳng định quá những gì studio thực sự cung cấp.
