@@ -47,6 +47,6 @@ bookingForm?.addEventListener('submit', (event) => {
     formData.get('idea') || '(chưa ghi)',
   ].join('\n');
   const note = document.querySelector('#form-note');
-  if (note) note.textContent = 'Email mẫu booking@example.com cần được thay bằng địa chỉ thật của studio.';
-  window.location.href = `mailto:booking@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  if (note) note.textContent = 'Ứng dụng email sẽ mở thư gửi đến tranhuuthanh1901@gmail.com. Bạn kiểm tra nội dung rồi bấm Gửi để hoàn tất.';
+  window.location.href = `mailto:tranhuuthanh1901@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
