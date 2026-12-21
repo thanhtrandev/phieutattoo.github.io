@@ -46,3 +46,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .direct-link-arrow{align-self:end;color:var(--orange);width:15px;height:15px}
 @media(max-width:900px){.direct-contact-heading{padding-left:4%;padding-right:4%}.direct-links{margin-left:4%;margin-right:4%}.direct-link{min-height:122px;padding-left:15px;padding-right:15px}}
 @media(max-width:680px){.direct-contact{padding-top:72px;padding-bottom:58px}.direct-contact-heading{display:block;padding:39px 0 27px}.direct-contact-heading h2{font-size:clamp(52px,12vw,78px)}.direct-contact-copy{max-width:360px;margin:15px 0 0;font-size:12px}.direct-links{grid-template-columns:1fr;margin:0;border-bottom:0}.direct-link{min-height:101px;grid-template-columns:1fr auto;grid-template-rows:auto auto;padding:15px 8px;border-right:0;border-bottom:1px solid var(--line)}.direct-link-name{font-size:26px}.direct-link-handle{font-size:9px}}
+
+
+/* Artist social links */
+.artist-social-links{display:flex;flex-wrap:wrap;gap:14px 22px;margin-top:19px}
+.artist-social-link{display:inline-flex;align-items:center;gap:9px;border-bottom:1px solid var(--line);padding-bottom:7px;color:var(--muted);font:8px var(--mono);letter-spacing:.09em;transition:color .2s,border-color .2s}
+.artist-social-link:hover{color:var(--ink);border-color:var(--orange)}
+.artist-social-link .icon-arrow{width:12px;height:12px;color:var(--orange)}
